@@ -9,7 +9,7 @@ import { Mail, MapPin, ArrowDown, Copy, Check, Download } from 'lucide-react'
 import CountUp from './CountUp'
 import HeroParticles from './HeroParticles'
 
-const TITLES = ['Software Engineer II', 'SAP BTP Specialist', 'Java Cloud Developer', 'SAP CAP Consultant']
+const TITLES = ['Software Engineer II', 'SAP BTP Developer', 'Java Cloud Developer', 'SAP CAP Consultant']
 
 function TypewriterTitle() {
   const [idx, setIdx] = useState(0)
@@ -92,8 +92,8 @@ export default function Hero() {
                   className="w-full h-full object-cover object-top" priority />
               </div>
               <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5 bg-[#0d0d18] rounded-full px-3 py-1.5 border border-white/10 whitespace-nowrap shadow-xl">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span className="text-[10px] font-bold text-emerald-400">Open to work</span>
+                <span aria-hidden className="text-[10px]">🏆</span>
+                <span className="text-[10px] font-bold text-amber-400">Employee of the Year 2026</span>
               </div>
             </div>
           </motion.div>
@@ -134,7 +134,7 @@ export default function Hero() {
             <motion.div {...fu(0.35)} className="flex flex-wrap justify-center lg:justify-start gap-3">
               <a href="#experience" className="btn-primary">View Experience</a>
               <a href="#contact" className="btn-secondary"><Mail size={14} /> Get in Touch</a>
-              <a href="/Amit_Kumar_Resume.docx" download
+              <a href="/Amit_Kumar_Resume.pdf" download
                 className="flex items-center gap-2 px-5 py-3 rounded-full text-xs font-bold border border-white/[0.1] bg-white/[0.03] text-slate-400 hover:text-white hover:border-emerald-500/40 hover:bg-emerald-500/[0.07] transition-all">
                 <Download size={13} className="text-emerald-400" /> Download CV
               </a>

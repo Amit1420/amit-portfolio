@@ -135,7 +135,7 @@ export default function Navbar() {
           <a href={`mailto:${profile.email}`}
             className="ml-3 px-4 py-1.5 rounded-full text-xs font-bold text-white transition-all hover:-translate-y-px"
             style={{ background: 'linear-gradient(135deg, #6366f1, #8b5cf6)', boxShadow: '0 3px 12px rgba(99,102,241,0.35)' }}>
-            Hire Me
+            Email Me
           </a>
         </div>
 
@@ -178,7 +178,7 @@ export default function Navbar() {
                   className="flex items-center justify-center w-full py-2.5 rounded-xl text-sm font-bold text-white transition-colors"
                   style={{ background: 'linear-gradient(135deg, #6366f1, #8b5cf6)' }}
                   onClick={() => setOpen(false)}>
-                  Hire Me
+                  Email Me
                 </a>
               </div>
             </div>

@@ -11,7 +11,6 @@ const ACCENT: Record<string, { border: string; iconBg: string; iconColor: string
   'Messaging':             { border: '#f59e0b', iconBg: 'rgba(245,158,11,0.12)',  iconColor: '#fcd34d' },
   'Security':              { border: '#ef4444', iconBg: 'rgba(239,68,68,0.12)',   iconColor: '#fca5a5' },
   'DevOps':                { border: '#ec4899', iconBg: 'rgba(236,72,153,0.12)',  iconColor: '#f9a8d4' },
-  'Methodology':           { border: '#06b6d4', iconBg: 'rgba(6,182,212,0.12)',   iconColor: '#67e8f9' },
 }
 
 export default function Skills() {
@@ -29,7 +28,7 @@ export default function Skills() {
           <h2 className="section-title">Technical Skills</h2>
           <div className="section-bar" />
           <p className="mt-5 text-slate-500 text-sm max-w-lg mx-auto leading-relaxed">
-            Spanning SAP BTP, cloud-native Java, AWS, and modern DevOps — built on 3+ years of enterprise delivery.
+            Spanning SAP BTP, cloud-native Java, AWS, and modern DevOps — used across 3+ years of enterprise delivery.
           </p>
         </motion.div>
 

@@ -31,16 +31,17 @@ src/
     Navbar.tsx          ← 'use client' — fixed, scroll-aware, mobile hamburger
     Hero.tsx            ← 'use client' — framer-motion fade-up animations
     About.tsx           ← 'use client' — summary, contact rows, highlight cards
-    Skills.tsx          ← 'use client' — 8 skill-group cards with tags
+    Skills.tsx          ← 'use client' — 7 skill-group cards with tags
     Experience.tsx      ← 'use client' — vertical timeline, current/past dots
     Projects.tsx        ← 'use client' — 2-col grid, highlight badge, hover glow
-    Awards.tsx          ← 'use client' — 2-col cards with shimmer hover
+    Awards.tsx          ← 'use client' — 3-col cards with shimmer hover
     Contact.tsx         ← 'use client' — contact rows + email CTA card
     Footer.tsx          ← Server Component — name, icons, copyright
   lib/
     data.ts             ← SINGLE SOURCE OF TRUTH for all resume content
 public/
   profile.jpeg          ← profile photo
+  Amit_Kumar_Resume.pdf ← CV linked from Hero (keep the .docx in sync)
 docs/
   PORTFOLIO.md          ← this file
 ```
@@ -55,12 +56,12 @@ All resume data lives in one file. **Never hard-code content in components.**
 
 | Export | Type | Purpose |
 |---|---|---|
-| `profile` | object | name, title, subtitle, tagline, email, phone, location, linkedin, summary |
-| `skillGroups` | array | `{ category, icon, skills[] }` — 8 groups |
+| `profile` | object | name, title, subtitle, tagline, email, location, linkedin, summary |
+| `skillGroups` | array | `{ category, icon, skills[] }` — 7 groups |
 | `experiences` | array | `{ company, location, period, duration, roles[] }` |
 | `projects` | array | `{ name, fullName, period, techStack[], bullets[], highlight }` |
 | `education` | object | `{ degree, institution, period }` |
-| `awards` | array | `{ title, org, date, description, icon }` |
+| `awards` | array | `{ title, org, date, description, icon, link? }` |
 | `stats` | array | `{ value, label }` — 4 hero stats |
 
 ### Role object shape (inside `experiences[].roles[]`)

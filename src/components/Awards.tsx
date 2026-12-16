@@ -30,7 +30,7 @@ export default function Awards() {
           <div className="section-bar" style={{ background: 'linear-gradient(90deg, #f59e0b, #f97316)' }} />
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-5">
+        <div className="grid md:grid-cols-3 gap-5">
           {awards.map((a, i) => {
             const content = (
               <div className="relative z-10 h-full flex flex-col">

@@ -3,11 +3,10 @@
 import { motion } from 'framer-motion'
 import LinkedinIcon from './LinkedinIcon'
 import { profile } from '@/lib/data'
-import { Mail, Phone, MapPin, Send } from 'lucide-react'
+import { Mail, MapPin, Send } from 'lucide-react'
 
 const contactItems = [
   { icon: <Mail size={17} />, label: 'Email', value: (p: typeof profile) => p.email, href: (p: typeof profile) => `mailto:${p.email}`, color: '#6366f1', bg: 'rgba(99,102,241,0.1)' },
-  { icon: <Phone size={17} />, label: 'Phone', value: (p: typeof profile) => p.phone, href: (p: typeof profile) => `tel:${p.phone}`, color: '#8b5cf6', bg: 'rgba(139,92,246,0.1)' },
   { icon: <MapPin size={17} />, label: 'Location', value: (p: typeof profile) => p.location, href: null, color: '#06b6d4', bg: 'rgba(6,182,212,0.1)' },
   { icon: <LinkedinIcon size={18} />, label: 'LinkedIn', value: (p: typeof profile) => p.linkedin.replace('https://', ''), href: (p: typeof profile) => p.linkedin, color: '#3b82f6', bg: 'rgba(59,130,246,0.1)', external: true },
 ]
@@ -28,7 +27,7 @@ export default function Contact() {
           <h2 className="section-title">Get In Touch</h2>
           <div className="section-bar" />
           <p className="mt-5 text-slate-500 text-sm max-w-lg mx-auto leading-relaxed">
-            Open to new opportunities in SAP BTP, Java backend, or cloud-native engineering.
+            Happy to connect about SAP BTP, Java backend, or cloud-native engineering.
           </p>
         </motion.div>
 
@@ -75,7 +74,7 @@ export default function Contact() {
               </div>
               <h3 className="text-xl font-extrabold text-white tracking-tight mb-3">Let&apos;s work together</h3>
               <p className="text-slate-400 text-sm leading-relaxed mb-8">
-                Have an SAP BTP project, need a Java backend architect, or want to discuss cloud-native microservices? I&apos;d love to connect.
+                Have an SAP BTP project, a Java backend question, or want to discuss cloud-native microservices? I&apos;d love to connect.
               </p>
               <a href={`mailto:${profile.email}`} className="btn-primary w-full justify-center">
                 <Mail size={15} /> Send an Email

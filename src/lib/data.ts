@@ -4,11 +4,10 @@ export const profile = {
   subtitle: "SAP BTP & Java Specialist",
   tagline: "Building cloud-native enterprise applications on SAP BTP with Java, Spring Boot, and microservices.",
   email: "amitkumar80999@gmail.com",
-  phone: "+91-99735-68704",
   location: "Patna, Bihar, India",
   linkedin: "https://linkedin.com/in/amitkumar1420",
   summary:
-    "Software Engineer II with 3+ years of experience in SAP Business Technology Platform (SAP BTP), Java, and Spring Boot. Currently working as SAP CAP Consultant for SAP Labs at KIBA Labs, building cloud-native Utilities industry applications. Recognized as Employee of the Year 2026 and Platinum Award recipient for outstanding performance.",
+    "Software Engineer II with 3+ years in Java and cloud development, including SAP BTP since 2024. Currently an SAP CAP Consultant for SAP Labs through KIBA Labs, building a utilities application used by 5+ distributors across 10,000+ metered installations. Promoted twice in three years and named Employee of the Year 2026.",
 };
 
 export const skillGroups = [
@@ -33,10 +32,11 @@ export const skillGroups = [
       "Java 11 / 17",
       "Spring Boot",
       "Spring Security",
+      "Spring WebFlux",
       "REST API",
       "Microservices",
-      "FeignClient",
       "Hibernate",
+      "JUnit",
     ],
   },
   {
@@ -47,6 +47,7 @@ export const skillGroups = [
       "AWS S3",
       "AWS RDS",
       "AWS ECS",
+      "AWS EKS",
       "Docker",
       "Kubernetes",
     ],
@@ -68,8 +69,6 @@ export const skillGroups = [
       "OAuth 2.0",
       "XSUAA",
       "JWT",
-      "Client Credentials Flow",
-      "Authorization Code Flow",
       "AWS Cognito",
     ],
   },
@@ -83,17 +82,6 @@ export const skillGroups = [
       "Git / GitHub",
       "Swagger / OpenAPI",
       "Nginx",
-    ],
-  },
-  {
-    category: "Methodology",
-    icon: "📋",
-    skills: [
-      "Agile / Scrum",
-      "SDLC",
-      "Code Review",
-      "Unit Testing",
-      "Integration Testing",
     ],
   },
 ];
@@ -125,10 +113,9 @@ export const experiences = [
         ],
         project: "MCM – SAP Utilities Measurement Concept Management",
         bullets: [
-          "Promoted to Software Engineer II effective July 1, 2026 for outstanding technical contributions to enterprise SAP BTP and cloud-native Java projects.",
-          "Continuing ownership of the MCM cloud application on SAP BTP, expanding capabilities for 5+ utility distributors managing Distributed Energy Resources (solar, EV chargers, batteries, heat pumps).",
-          "Driving architectural improvements across OData V4 services, CDS data models, and SAP Event Mesh integrations with SAP S/4HANA Utilities.",
-          "Leading end-to-end feature delivery covering design, development, Cloud Foundry deployment, and post-go-live stabilization.",
+          "Own feature delivery for the MCM cloud application, from design through Cloud Foundry deployment and post-go-live support.",
+          "Reduced integration latency by 25% through architectural improvements to OData V4 services, CDS data models, and SAP Event Mesh integrations with SAP S/4HANA Utilities.",
+          "Lead a cross-functional team of 6+ engineers, mentoring on SAP CAP (Java) and coordinating with SAP technical and functional teams.",
         ],
       },
       {
@@ -150,8 +137,9 @@ export const experiences = [
         ],
         project: null,
         bullets: [
-          "Progressed to Software Engineer I, taking increased ownership of SAP BTP cloud-native development and enterprise Java microservices.",
-          "Contributed to end-to-end delivery of OData V4 services, CDS data models, and event-driven integrations on SAP BTP Cloud Foundry.",
+          "Led delivery of 8+ OData V4 services and CDS data models for the MCM cloud application.",
+          "Reduced manual orchestration effort by 30% by automating 6+ energy-device workflows with SAP Event Mesh handlers.",
+          "Supported Cloud Foundry deployments and production stabilization.",
         ],
       },
       {
@@ -177,7 +165,7 @@ export const experiences = [
           "Developed 15+ OData V4 REST services and CDS data models for MCM classes, models, and instances — reducing manual data modelling effort by 40%.",
           "Integrated MCM Cloud Application with SAP S/4HANA Utilities MCM Add-On via SAP Event Mesh for real-time master data orchestration across 3+ enterprise systems.",
           "Implemented Java event handlers for 10+ instance change workflows: installation, modification, dismantling, and decommissioning.",
-          "Enabled consumer-to-prosumer transitions with 100% data consistency; secured APIs with XSUAA and OAuth 2.0.",
+          "Enabled consumer-to-prosumer transitions; secured APIs with XSUAA and OAuth 2.0.",
           "Supported full SDLC across development, testing, Cloud Foundry deployment, and post-go-live stabilization.",
         ],
       },
@@ -275,7 +263,7 @@ export const projects = [
     ],
     bullets: [
       "Built 8+ reactive microservices processing 5000+ events/day using Spring WebFlux and Apache Kafka.",
-      "Achieved 85% code coverage with 100+ JUnit tests; reduced inter-service latency by 30% via FeignClient.",
+      "Achieved 85% code coverage with 100+ JUnit tests.",
     ],
     highlight: "5000+ events/day",
   },
@@ -306,6 +294,14 @@ export const education = {
 
 export const awards = [
   {
+    title: "Third Prize, Build#thon 2026",
+    org: "KIBA Labs",
+    date: "October 2026",
+    description:
+      "Won third prize with team Vasistha-10 at Build#thon 2026, the AI hackathon organised by KIBA Labs at STPI Patna.",
+    icon: "🥉",
+  },
+  {
     title: "Employee of the Year",
     org: "KIBA Labs",
     date: "January 2026",
@@ -327,7 +323,7 @@ export const awards = [
 
 export const stats = [
   { value: "3+", label: "Years Experience" },
-  { value: "15+", label: "OData V4 Services Built" },
+  { value: "15+", label: "OData V4 Services for MCM" },
   { value: "5+", label: "Utility Distributors Served" },
   { value: "10+", label: "Microservices Built" },
 ];
